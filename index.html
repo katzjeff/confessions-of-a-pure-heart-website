@@ -29,13 +29,17 @@
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="bird" viewBox="0 0 40 20"><path d="M0 10C8 0 16 2 20 10 24 2 32 0 40 10 32 6 24 8 20 14 16 8 8 6 0 10Z"/></symbol></svg>
 
 <nav aria-label="Primary">
-  <ul>
-    <li><a href="#home">Home</a></li>
-    <li><a href="#book">The Book</a></li>
-    <li><a href="#excerpts">Excerpts</a></li>
-    <li><a href="#author">The Author</a></li>
-    <li><a href="#connect">Stay Connected</a></li>
-  </ul>
+  <div class="nav-bar">
+    <a class="nav-brand" href="#home" aria-label="Confessions of a Pure Heart, home"><svg viewBox="0 0 40 20" aria-hidden="true"><use href="#bird"/></svg><span>Confessions</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <ul id="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#book">The Book</a></li>
+      <li><a href="#excerpts">Excerpts</a></li>
+      <li><a href="#author">The Author</a></li>
+      <li><a href="#connect">Stay Connected</a></li>
+    </ul>
+  </div>
 </nav>
 
 <main>

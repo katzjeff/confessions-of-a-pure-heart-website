@@ -7,6 +7,14 @@
   var el = function(t,a,txt){var e=document.createElement(t);for(var k in (a||{}))e.setAttribute(k,a[k]);if(txt)e.textContent=txt;return e};
   var launched = C.status === 'post-launch';
 
+  /* Mobile menu */
+  var nav=$('nav'),mbtn=$('.menu-btn');
+  function setMenu(o){nav.classList.toggle('open',o);document.body.classList.toggle('menu-open',o);mbtn.setAttribute('aria-expanded',o);mbtn.setAttribute('aria-label',o?'Close menu':'Open menu')}
+  mbtn.addEventListener('click',function(){setMenu(!nav.classList.contains('open'))});
+  $$('#nav-links a, .nav-brand').forEach(function(a){a.addEventListener('click',function(){setMenu(false)})});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false)});
+  window.addEventListener('resize',function(){if(window.innerWidth>=896)setMenu(false)});
+
   /* Launch-state visibility */
   $$('[data-launch="pre"]').forEach(function(n){n.hidden=launched});
   $$('[data-launch="post"]').forEach(function(n){n.hidden=!launched});
