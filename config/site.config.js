@@ -23,7 +23,7 @@ window.KALAMU_CONFIG = {
     { "text": "[Excerpt placeholder — to be replaced with a passage supplied by the author.]", "source": "Piece title or number" }
   ],
   "authorBio": "Jeffrey Aligula is reflective by nature and endlessly curious about life. He turns to poetry and prose to explore what it means to be human: the tenderness, the doubt, the faith and the things that are left unsaid. [Placeholder biography — to be replaced with the author’s own words.]",
-  "authorPortrait": "",
+  "authorPortrait": "assets/img/myportrait2.png",
   "social": { "instagram": "", "tiktok": "", "email": "" },
   "privacyUrl": "",
   "privacyText": "[Placeholder — replace with your full privacy policy.] Email addresses collected here are used only to send updates about Confessions of a Pure Heart, are stored by the mailing service you connect, and can be removed on request at any time.",
