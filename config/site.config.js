@@ -5,7 +5,7 @@
    directly from disk (file://).
    ============================================================ */
 window.KALAMU_CONFIG = {
-  "book": { "title": "Confessions of a Pure Heart", "author": "Jeffrey Aligula", "cover": "", "coverAlt": "Cover of Confessions of a Pure Heart" },
+  "book": { "title": "Confessions of a Pure Heart", "author": "Aurelius Imara", "cover": "", "coverAlt": "Cover of Confessions of a Pure Heart" },
   "status": "pre-launch",
   "purchase": {
     "heading": "Buy the Book",
@@ -22,7 +22,7 @@ window.KALAMU_CONFIG = {
     { "text": "[Excerpt placeholder — to be replaced with a passage supplied by the author.]", "source": "Piece title or number" },
     { "text": "[Excerpt placeholder — to be replaced with a passage supplied by the author.]", "source": "Piece title or number" }
   ],
-  "authorBio": "Jeffrey Aligula is reflective by nature and endlessly curious about life. He turns to poetry and prose to explore what it means to be human: the tenderness, the doubt, the faith and the things that are left unsaid. [Placeholder biography — to be replaced with the author’s own words.]",
+  "authorBio": "Aurelius Imara is reflective by nature and endlessly curious about life. He turns to poetry and prose to explore what it means to be human: the tenderness, the doubt, the faith and the things that are left unsaid. [Placeholder biography — to be replaced with the author’s own words.]",
   "authorPortrait": "assets/img/myportrait2.png",
   "social": { "instagram": "", "tiktok": "", "email": "" },
   "privacyUrl": "",
